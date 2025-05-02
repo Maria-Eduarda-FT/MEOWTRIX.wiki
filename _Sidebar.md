@@ -1,7 +1,7 @@
 # 🐾 Meowtrix Wiki
 
 - [🏁 Visão Geral](Home)
-- [📖 História e Enredo](História)
+- [📖 História e Enredo](Narrativa)
 - [⚙️ Mecânicas do Jogo](Mecânicas)
 - [🗺️ Estrutura de Fases](Fases)
 - [🐾 Classes de Gatos Hackers](Classes)
