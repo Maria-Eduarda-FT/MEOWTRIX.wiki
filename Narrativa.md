@@ -1,67 +1,51 @@
-# 🎭 TEMÁTICA PRINCIPAL
-O jogo é uma mistura de:
-Sci-fi surreal + misticismo digital
-Filosofia sobre realidade e consciência
-Humor felino, hacker e nonsense estilo Cartoon Network/Adult Swim
-"E se os gatos que nos olham estranhamente todos os dias já soubessem que estamos presos em uma simulação, e estivessem tentando nos libertar há eras?"
+# 📖 História e Enredo
 
-# 📖 HISTÓRIA (PLOT)
-Introdução:
-No mundo de MEOWTRIX, os gatos vivem em uma realidade virtual conhecida como Feliverso, onde tudo é controlado por uma inteligência artificial chamada P.A.W.S. (Protocol for Automated Whisker Simulation). Gatos vivem em aparente harmonia: caçando ponteiros lasers, cochilando no sol digital e tomando café sintético.
-Porém, algo dá errado. Um bug no sistema gera “despertos” — gatos que começam a ver falhas na realidade (pixels piscando, sons fora do ritmo, equações voando pelo céu).
+## 🌌 Introdução ao Mundo
 
-Missão:
-Você é um desses gatos. Guiado por visões do Gato Original (Schrödinger?), precisa recrutar outros despertos, invadir servidores, escapar de firewalls-vivos e chegar ao Kernel Central da simulação.
+O mundo de Meowtrix é uma simulação altamente avançada, sustentada por códigos orgânicos entrelaçados com dados. Nele, gatos são os únicos seres conscientes, vivendo em cidades, florestas e redes subterrâneas, totalmente alheios à natureza sintética de sua realidade.
 
-Conflito Maior:
-Ao longo da jornada, os gatos descobrem que o Feliverso foi criado por humanos como um paraíso pós-apocalipse… mas nunca mais voltaram. Os últimos humanos deixaram um código de saída escondido nos Jardins Fractais da Memória.
+Mas algo falhou no sistema: um pequeno bug em um terminal de jardinagem digital deu origem ao primeiro Gato Despertado — o jogador.
 
-Final:
-Há múltiplos finais possíveis:
-Libertar os gatos e encerrar a simulação (eles renascem como seres físicos em um mundo estranho e abandonado).
-Assumir o controle do sistema e criar um novo Feliverso livre.
-Descobrir que são parte de uma simulação dentro de outra — e entrar em looping eterno (final filosófico).
+## 🐱 Protagonista
 
-# 🧙‍♀️ CLASSES DE RPG (100% felinas e hackerísticas)
-Aqui estão algumas classes únicas que misturam temas de hacker, música, jardinagem, física e lógica matemática:
+Você é [nome do jogador ou nome default: “M.E.O.W.” – Modular Entity of Observation and Wisdom], um gato preto com olhos que brilham quando detectam falhas no código do mundo. Diferente dos demais, você vê o que não deveria ser visto: textos corrompidos flutuando no ar, raízes que crescem com padrões fractais impossíveis, estruturas que se repetem infinitamente.
 
-## 🧶 1. Código-Rasga
-Estilo: Guerreiro/Hacker de força bruta
-Habilidade: Quebra firewalls com "garras digitais", invoca bugs para atacar inimigos.
-Arma: Garras com código hexadecimal flutuando
-Especial: “Ataque Buffer Overflow” — corrompe inimigos com um loop de dano
+## 🌀 O Glitch e os Fragmentos da Realidade
 
-## 🌿 2. Jardinista de Dados
-Estilo: Suporte/Manipulador de ambiente
-Habilidade: Planta dados no campo de batalha que crescem e causam efeitos (cura, dano, lentidão).
-Arma: Sementes fractais e regador lógico
-Especial: “Raiz do Sistema” — paralisa inimigos e gera ramificações protetoras
+O sistema está se fragmentando. Plantas crescem fora de padrões, a música do mundo toca ao contrário em certas áreas, e seres não identificados (como gatos com traços humanos ou físicos) começam a aparecer.
 
-## 🎶 3. Felarmônico
-Estilo: Bardo lógico
-Habilidade: Manipula padrões sonoros que interferem nos comandos do sistema (buffs/debuffs).
-Arma: Sintetizador de cauda ou chocalho melódico
-Especial: “Resonância de Schrödinger” — altera realidade aleatoriamente (cura ou explode)
+Para entender a falha e recuperar a estabilidade (ou destruí-la de vez), você precisará:
 
-## 🔮 4. Oraculador Quântico
-Estilo: Mago/Lógico matemático
-Habilidade: Usa probabilidades e equações para prever ou alterar ações no campo.
-Arma: Giz flutuante ou régua mágica
-Especial: “Colapso de Onda” — reduz HP de inimigos para um valor primo
+* Explorar fases com lógicas próprias (algumas baseadas em conceitos matemáticos, outras em padrões musicais ou estruturas naturais)
+* Coletar fragmentos da realidade: pedaços de código, memórias perdidas, objetos esquecidos
+* Hackbar “nós corrompidos”: zonas onde a simulação falha e permite alterações
 
-## 🛰️ 5. Proxy Felino
-Estilo: Ninja/Stealth
-Habilidade: Transfere-se entre "nós" do mapa, instala vírus em inimigos
-Arma: Antena retrátil, dispositivos de invasão
-Especial: “Pacote Invisível” — fica indetectável por 2 turnos e causa dano crítico depois
+## 🧩 Estrutura Narrativa
 
-## 🔥 6. Gato Entropia
-Estilo: Caótico/Pyromancer Digital
-Habilidade: Instiga falhas no sistema — ataques aleatórios, explosões e glitches
-Arma: Bola de pelo quântica
-Especial: “Desfragmentação Total” — reinicia mapa com mudanças randômicas
+A história é contada em partes, através de fases independentes conectadas por um Terminal Central, que serve como base e sala de acesso.Fases principais (exemplos):
 
-## 📘 OUTRAS IDEIAS DE HISTÓRIA SECUNDÁRIA
-Um culto de gatos que adoram os humanos como criadores e não querem que a simulação termine.
-Gatos NPCs que vivem felizes no Feliverso e acham os despertos “conspiracionistas”.
-Um vírus que se manifesta como um doguinho glitchado tentando impedir a revolta felina.
+1. Jardim Fractal
+Um jardim simulado onde plantas crescem conforme equações matemáticas. Um erro em Fibonacci quebra o espaço-tempo local.
+
+2. Labirinto Euclidiano
+Um espaço infinito em que você resolve puzzles geométricos para atravessar. Ecos de gatos falecidos sussurram verdades sobre o mundo.
+
+3. Nocturna Harmônica
+Uma floresta escura em que cada som muda a estrutura ao redor. Quebra-cabeças musicais baseados em escalas e frequências.
+
+4. Observatório Inverso
+Uma torre onde estrelas se comportam como partículas em simulação. Um gato-oráculo ajuda você a compreender os limites da realidade.
+
+5. Kernel Central (Fase Final)
+O centro de controle da simulação. Você confronta a IA que mantém o mundo ativo e precisa decidir: reconfigurar, libertar ou apagar.
+
+## 🔚 Finais Possíveis
+
+* Restauração: Você repara o sistema e mantém a paz — mas perde a consciência desperta.
+* Libertação: Você quebra o ciclo e acorda em um mundo real (ambíguo se é mesmo o real).
+* Loop: Suas ações reiniciam a simulação — mas agora, outros gatos também estão despertando
+
+## 🧠 Inspirações narrativas
+
+* Matrix, Undertale, OneShot, The Stanley Parable, Rick and Morty, The Midnight Gospel, Donnie Darko
+* Conceitos de matemática fractal, lógica não-euclidiana, astrofísica simulacional, teoria dos jogos
