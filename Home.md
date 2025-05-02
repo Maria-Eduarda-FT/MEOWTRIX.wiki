@@ -1,10 +1,10 @@
 # 🏁 Visão Geral do Meowtrix: O Despertar Felino 🐾✨
 
-**Gênero:** RPG Tático 3D com elementos de puzzle, exploração narrativa e ficção científica surrealista
-**Plataforma alvo:** Desktop (Windows/Linux/Mac)
-**Motor de jogo:** Godot Engine 4
-**Estilo visual:** 3D estilizado com estética glitch, holográfica e botânica
-**Status do projeto:** Em planejamento e prototipagem
+* **Gênero:** RPG Tático 3D com elementos de puzzle, exploração narrativa e ficção científica surrealista
+* **Plataforma alvo:** Desktop (Windows/Linux/Mac)
+* **Motor de jogo:** Godot Engine 4
+* **Estilo visual:** 3D estilizado com estética glitch, holográfica e botânica
+* **Status do projeto:** Em planejamento e prototipagem
 
 ## 🎬 Premissa
 
